@@ -1,0 +1,9 @@
+{
+  "rev": 1,
+  "list": [
+    { "t": "Welche Sprachen sind in Biel/Bienne Amtssprachen?", "o": ["Deutsch", "Französisch", "Italienisch", "Rätoromanisch"], "c": [true, true, false, false] },
+    { "t": "An welchem See liegt Biel?", "o": ["Thunersee", "Bielersee", "Neuenburgersee", "Murtensee"], "c": [false, true, false, false] },
+    { "t": "In welchem Kanton liegt Biel?", "o": ["Solothurn", "Jura", "Bern", "Neuenburg"], "c": [false, false, true, false] },
+    { "t": "Welche Uhrenmarken haben ihren Hauptsitz in Biel?", "o": ["Omega", "Swatch", "Patek Philippe", "Rolex"], "c": [true, true, false, false] }
+  ]
+}
